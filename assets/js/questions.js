@@ -200,7 +200,7 @@ window.ANKI_QUESTIONS = {
     { id: '1.3_20', q: 'Wie kennzeichnet man statische Attribute oder Methoden?', a: 'Sie werden unterstrichen dargestellt.' },
     { id: '1.3_21', q: 'Wie wird ein Interface in einem Klassendiagramm dargestellt?', a: 'Als Rechteck mit dem Stereotyp <<interface>> oder als kleiner Kreis (Lollipop-Notation).' },
     { id: '1.3_22', q: 'Was symbolisiert eine gestrichelte Linie mit Pfeilspitze?', a: 'Eine Abhängigkeitsbeziehung (Dependency). Eine Änderung in der Zielklasse kann die Quellklasse beeinflussen.' },
-    { id: '1.3_23', q: 'Was bedeutet eine gestrichelte Linie mit einer hohlen Dreieckspitze?', a: 'Realization: Eine Klasse implementiert ein Interface oder eine abstrakte Klasse.' },
+    { id: '1.3_23', q: 'UML: Was bedeutet eine gestrichelte Linie mit einer geschlossenen (hohlen) Dreieckspitze?', a: 'Realisierung (Interface-Implementierung): Eine Klasse implementiert die Methoden einer Schnittstelle (Interface). Hinweis: Das Erben von einer abstrakten oder konkreten Klasse ist Generalisierung/Vererbung und wird mit einer durchgezogenen Linie dargestellt.' },
     { id: '1.3_24', q: 'Unterschied zwischen Assoziation und Abhängigkeit?', a: 'Assoziation: Strukturelle, dauerhafte Beziehung (Feld in der Klasse). Abhängigkeit: Kurzfristige Nutzung (z.B. lokaler Parameter).' },
     { id: '1.3_25', q: 'Wie benennt man Assoziationen sinnvoll?', a: 'Durch ein Verb und ggf. eine Leserichtung (kleines Dreieck), z.B. "bestellt >".' },
     { id: '1.3_26', q: 'Was bedeutet Navigierbarkeit bei einer Assoziation?', a: 'Ein Pfeil am Ende zeigt an, dass ein Objekt das andere kennt, aber nicht zwingend umgekehrt.' },
