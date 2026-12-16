@@ -1425,12 +1425,29 @@ const app = {
 
   // --- TIMER ---
   updateCountdown() {
-    // Ziel: Herbstprüfung 2026 (25. November)
-    const target = new Date('2026-11-25T08:00:00');
+    // Offizielle IHK-AkA Prüfungstermine (AP2 IT-Berufe)
+    const examDates = [
+      '2027-04-28T08:00:00',
+      '2027-11-24T08:00:00',
+      '2028-04-26T08:00:00',
+    ];
     const now = new Date();
+    const targetIso =
+      examDates.find((d) => new Date(d) >= now) ||
+      examDates[examDates.length - 1];
+    const target = new Date(targetIso);
     const diff = Math.ceil((target - now) / (1000 * 60 * 60 * 24));
     const el = document.getElementById('headerCountdown');
     if (el) el.textContent = diff > 0 ? diff : '0';
+
+    const formatted = [
+      String(target.getDate()).padStart(2, '0'),
+      String(target.getMonth() + 1).padStart(2, '0'),
+      target.getFullYear(),
+    ].join('.');
+    document.querySelectorAll('[data-exam-date]').forEach((node) => {
+      node.textContent = formatted;
+    });
   },
 
   setPomoTime(min) {

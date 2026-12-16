@@ -1,4 +1,4 @@
-const CACHE_NAME = "ap2-tracker-v3.1.5-rev2"; // rev: fix-import-and-stats
+const CACHE_NAME = "ap2-tracker-v3.1.5-rev3"; // rev: exam-dates-2027
 const ASSETS = [
 	"index.html",
 	"glossar.html",
@@ -18,7 +18,7 @@ const ASSETS = [
 	"assets/js/confetti.js?v=3.1.5",
 	"assets/js/data.js?v=3.1.5",
 	"assets/js/questions.js?v=3.1.5.1",
-	"assets/js/app.js?v=3.1.5.1",
+	"assets/js/app.js?v=3.1.5.2",
 	"assets/js/subnet.js?v=3.1.5",
 	"assets/js/sql.js?v=3.1.5",
 	"assets/js/pseudocode.js?v=3.1.5",
